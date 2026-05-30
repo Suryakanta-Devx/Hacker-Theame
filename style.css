@@ -1,0 +1,376 @@
+* {
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	-o-user-select: none;
+	user-select: none;
+}
+
+body {
+	margin: 0;
+	background: #000;
+	color: #666;
+	font-family: Arial, Helvetica, sans-serif;
+	overflow: hidden;
+	height: 500px;
+}
+
+div {
+	position: absolute;
+}
+
+/* ------------------ MAIN CONTAINER ------------------ */
+#container {
+	height: 300px;
+	width: 400px;
+	margin-top: -150px;
+	margin-left: -200px;
+	top: 50%;
+	left: 50%;
+	border: 1px solid #666;
+	-webkit-perspective: 700;
+	-moz-perspective: 700px;
+	-webkit-animation: start 1s linear;
+	overflow: hidden;
+}
+
+@-webkit-keyframes start {
+	from {-webkit-transform: scale(0);}
+	to   {-webkit-transform: scale(1);}
+}
+
+/* ------------------ A1 ------------------ */
+#a1 {
+	top: 4px; left: 20px;
+	height: 4px;
+	width: 70px;
+	border: 1px dotted #666;
+}
+
+#a11 {
+	left: 0; top: 0;
+	height: 100%;
+	background: #666;
+	-webkit-animation: a11 4s ease-in-out infinite;
+	-moz-animation: a11 4s ease-in-out infinite;
+}
+
+@-webkit-keyframes a11 {
+	from {width: 70%;}
+	10%  {width: 20%;}
+	20%  {width: 90%;}
+	30%  {width: 60%;}
+	40%  {width: 100%;}
+	50%  {width: 10%;}
+	60%  {width: 30%;}
+	70%  {width: 20%;}
+	80%  {width: 50%;}
+	90%  {width: 10%;}
+	to   {width: 70%;}
+}
+
+@-moz-keyframes a11 {
+	from {width: 70%;}
+	10%  {width: 20%;}
+	20%  {width: 90%;}
+	30%  {width: 60%;}
+	40%  {width: 100%;}
+	50%  {width: 10%;}
+	60%  {width: 30%;}
+	70%  {width: 20%;}
+	80%  {width: 50%;}
+	90%  {width: 10%;}
+	to   {width: 70%;}
+}
+
+/* ------------------ A2 ------------------ */
+#a2 {
+	top: 18px; left: 50px;
+	height: 30px;
+	width: 30px;
+	border-radius: 50%;
+	border: 1px dashed #666;
+}
+
+#a21 {
+	top: 8px; left: 13px;
+	height: 14px;
+	width: 4px;
+	background: #333;
+	border-radius: 3px;
+	-webkit-animation: a21 8s linear infinite;
+	-moz-animation: a21 8s linear infinite;
+}
+
+@-webkit-keyframes a21 {
+	from {-webkit-transform: rotateZ(0deg) translateY(50%);}
+	to   {-webkit-transform: rotateZ(360deg) translateY(50%);}
+}
+
+@-moz-keyframes a21 {
+	from {-moz-transform: rotateZ(0deg) translateY(50%);}
+	to   {-moz-transform: rotateZ(360deg) translateY(50%);}
+}
+
+/* ------------------ A3 ------------------ */
+#a3 {
+	top: 20px; left: 20px;
+	height: 200px;
+	width: 20px;
+	font-size: 50%;
+}
+
+#a3 span {
+	display: block;
+	margin-bottom: 10px;
+	text-shadow: 0 0 1px #666;
+}
+
+@-webkit-keyframes a3 {
+	from {opacity: 0;}
+	50%  {opacity: 1;}
+	to   {opacity: 0;}
+}
+
+@-moz-keyframes a3 {
+	from {opacity: 0;}
+	50%  {opacity: 1;}
+	to   {opacity: 0;}
+}
+
+/* ------------------ A4 ------------------ */
+#a4 {
+	top: 60px;
+	height: 150px;
+	width: 14px;
+}
+
+#a4 span {
+	display: block;
+	height: 2px;
+	width: 100%;
+	background: #666;
+	margin-bottom: 3px;
+}
+
+/* ------------------ A5 ------------------ */
+#a5 {
+	height: 30px;
+	width: 400px;
+	bottom: 0;
+	overflow: hidden;
+	border-top: 1px solid #666;
+}
+
+#a5 span {
+	display: block;
+	position: relative;
+	float: left;
+	height: 30px;
+	width: 24px;
+	border-right: 1px solid #666;
+}
+
+#a5 span:first-child {
+	margin-left: 12px;
+	border-left: 1px solid #666;
+}
+
+#a5 span b {
+	position: absolute;
+	top: 2px; left: 2px; right: 2px; bottom: 2px;
+	background: #666;
+	opacity: 0;
+	-webkit-animation: a4 2s linear infinite;
+	-moz-animation: a4 2s linear infinite;
+}
+
+@-webkit-keyframes a4 {
+	from {opacity: 0;}
+	50%  {opacity: 1;}
+	to   {opacity: 0;}
+}
+
+@-moz-keyframes a4 {
+	from {opacity: 0;}
+	50%  {opacity: 1;}
+	to   {opacity: 0;}
+}
+
+/* ------------------ A6 ------------------ */
+#a6 {
+	text-transform: uppercase;
+	left: 90px; top: 0;
+	width: 220px;
+	padding: 2px 0;
+	font-size: 75%;
+	text-align: center;
+}
+
+/* ------------------ A7 ------------------ */
+#a7 {
+	top: 5px;
+	right: 10px;
+	width: 80px;
+	text-align: right;
+}
+
+#a7 span {
+	display: block;
+}
+
+#a7 span b {
+	font-weight: normal;
+	margin-left: -4px;
+	text-shadow: 0 0 1px #666;
+}
+
+#a71 {font-size: 40%;}
+#a72 {font-size: 50%;}
+#a73 {font-size: 100%;}
+#a74 {font-size: 80%;}
+#a75 {font-size: 50%;}
+#a76 {font-size: 40%;}
+
+/* ------------------ A8 ------------------ */
+#a8 {
+	top: 80px; right: 7px;
+	height: 160px;
+	width: 50px;
+	border-bottom: 2px solid #666;
+}
+
+#a8 span {
+	display: block;
+	margin-left: 10%;
+	width: 80%;
+	height: 1px;
+	background: #666;
+	margin-bottom: 3px;
+}
+
+#a81 {
+	top: 0;
+	width: 100%;
+	background: #000;
+	-webkit-animation: a81 2s ease-in-out infinite;
+	-moz-animation: a81 2s ease-in-out infinite;
+}
+
+@-webkit-keyframes a81 {
+	from {height: 0;}
+	20%  {height: 50px;}
+	40%  {height: 10px;}
+	60%  {height: 120px;}
+	80%  {height: 70px;}
+	to   {height: 0;}
+}
+
+@-moz-keyframes a81 {
+	from {height: 0;}
+	20%  {height: 50px;}
+	40%  {height: 10px;}
+	60%  {height: 120px;}
+	80%  {height: 70px;}
+	to   {height: 0;}
+}
+
+/* ------------------ A9 ------------------ */
+#a9 {
+	bottom: 37px;
+	right: 7px;
+	font-size: 80%;
+	text-align: right;
+	text-shadow: 0 0 1px #666;
+}
+
+#a9 span {
+	margin-left: -4px;
+}
+
+/* ------------------ A10 ------------------ */
+#a10 {
+	width: 200px;
+	bottom: 56px;
+	right: 70px;
+	font-size: 40%;
+	text-align: right;
+}
+
+#a10 span {
+	position: absolute;
+	top: 1px;
+	height: 60%;
+	width: 100px;
+	background: #666;
+	right: 60px;
+	-webkit-animation: a10 2s ease-in-out infinite;
+	-moz-animation: a10 2s ease-in-out infinite;
+}
+
+@-webkit-keyframes a10 {
+	from {width: 100px;}
+	20%  {width: 10px;}
+	40%  {width: 140px;}
+	60%  {width: 50px;}
+	80%  {width: 120px;}
+	to   {width: 100px;}
+}
+
+@-moz-keyframes a10 {
+	from {width: 100px;}
+	20%  {width: 10px;}
+	40%  {width: 140px;}
+	60%  {width: 50px;}
+	80%  {width: 120px;}
+	to   {width: 100px;}
+}
+
+/* ------------------ B1 ------------------ */
+#b1 {
+	bottom: 32px;
+	width: 100px;
+	height: 50px;
+	left: 10px;
+}
+
+#b1 span {
+	position: absolute;
+	bottom: 0;
+	height: 50px;
+	width: 7px;
+	background: #666;
+}
+
+.b110 {right: 5px; -webkit-animation: b1 1s ease-in-out infinite; -moz-animation: b1 1s ease-in-out infinite;}
+.b19  {right: 15px; -webkit-animation: b1 2s ease-in-out infinite; -moz-animation: b1 2s ease-in-out infinite;}
+.b18  {right: 25px; -webkit-animation: b1 1.5s ease-in-out infinite; -moz-animation: b1 1.5s ease-in-out infinite;}
+.b17  {right: 35px; -webkit-animation: b1 1.8s ease-in-out infinite; -moz-animation: b1 1.8s ease-in-out infinite;}
+.b16  {right: 45px; -webkit-animation: b1 1.1s ease-in-out infinite; -moz-animation: b1 1.1s ease-in-out infinite;}
+.b15  {right: 55px; -webkit-animation: b1 1.7s ease-in-out infinite; -moz-animation: b1 1.7s ease-in-out infinite;}
+.b14  {right: 65px; -webkit-animation: b1 1.2s ease-in-out infinite; -moz-animation: b1 1.2s ease-in-out infinite;}
+.b13  {right: 75px; -webkit-animation: b1 1.6s ease-in-out infinite; -moz-animation: b1 1.6s ease-in-out infinite;}
+.b12  {right: 85px; -webkit-animation: b1 1.3s ease-in-out infinite; -moz-animation: b1 1.3s ease-in-out infinite;}
+.b11  {right: 95px; -webkit-animation: b1 2s ease-in-out infinite; -moz-animation: b1 2s ease-in-out infinite;}
+
+@-webkit-keyframes b1 {
+	from {height: 50px;}
+	20%  {height: 10px;}
+	40%  {height: 30px;}
+	60%  {height: 5px;}
+	80%  {height: 20px;}
+	to   {height: 50px;}
+}
+
+@-moz-keyframes b1 {
+	from {height: 50px;}
+	20%  {height: 10px;}
+	40%  {height: 30px;}
+	60%  {height: 5px;}
+	80%  {height: 20px;}
+	to   {height: 50px;}
+}
+
+/* ------------------ FIGURE & INNER ------------------ */
+
+/* (Your provided CSS continues here with #figure, #f1, #f2, #f3 … up to #f9) */
